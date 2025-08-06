@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="subnav">
+       <img src="https://tse4.mm.bing.net/th?id=OIP.9zyo9hLQqGuUci_dpPGIdwHaHa&pid=Api&P=0&h=220" alt="House Icon" class="logo">              
+       <h1 class="title">M&B Remodeling</h1>
+       <div class="hamburger" onclick="toggleMenu()">☰</div> 
+      <div class="nav-links"> 
+       <div class="branding"></div>
+       <a href="index.html">Home</a>
+       <a href="about.html">About</a>         
+       <a href="Services.html">Services</a>         
+       <a href="index.html">Work</a>        
+       <a href="index.html">Contact</a>
+       <a href="index.html">123-456-7890</a>
+  </div>
+     </div>
+
+
+     <h2>Our Work</h2>
+     <p>You’re invited to browse a selection of recently completed projects below.</p>
+     <div class="image-grid">
+     <img class="img1"  src="img2.avif">
+     <img class="img2" src="img18.avif">
+     
+     <img class="img3" src="img19.avif">
+     <img class="img4" src="img20.avif">
+     <img class="img5" src="img21.avif" >
+     <img class="img6" src="img22.avif">
+     </div>
+      <div class="black">
+      <h4>Create your dream home.</h4>
+      <h5>Tell us about your project today.</h5>
+      <button class="btn">Get a Free Estimate</button>
+    </div>
+     <footer>
+        
+      
+        <div class="copyright">
+              © 2035 by M&B Remodelling. Powered and secured by <a href="https://wix.com" target="_blank">Wix</a>
+            </div>
+            <div class="social-icons">
+              <a href="#"><i class="fa fa-facebook-f"></i></a>
+              <a href="#"><i class="fa fa-twitter"></i></a>
+              <a href="#"><i class="fa fa-youtube-play"></i></a>
+            </div>
+          </footer>
+      
+     
+     <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&family=Smooch+Sans:wght@100..900&display=swap');
+
+        @font-face {
+  font-family: 'Pacifico';
+  src: url('fonts/Pacifico-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+    @font-face {
+  font-family: 'Bungee';
+  src: url('fonts/Bungee-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+        .btn {
+    margin: 30px auto;
+    display: block;
+    font-size: 16px;
+    padding: 12px 24px;
+    
+  }
+        .btn{
+  padding: 10px 20px;
+  margin-top: 90px;
+  background: white;
+  color: #333;
+  border: none;
+  cursor: pointer;
+  margin-left: 660px;
+}
+h4{
+    font-size: 40px;
+    color: white;
+    margin-left:550px;
+    
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+h5{
+    font-size: 40px;
+    color: white;
+    margin-left:500px;
+    
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+        footer {
+      background-color: #f5f5f5;
+      padding: 40px 20px 20px 20px;
+      text-align: center;
+      font-size: 14px;
+      color: #666;
+    }
+    
+    .copyright {
+      margin-top: 20px;
+      
+      font-size: 13px;
+    }
+    .social-icons {
+      margin-top: 20px;
+    }
+
+    .social-icons a {
+      text-decoration: none;
+      color: black;
+      font-size: 18px;
+      
+    }
+    .black{
+  width: 100%;
+  height:400px;
+  background-color: black;
+  margin-top: 50px;
+  position: absolute;
+  margin-top: 900px;
+}
+.btn{
+  padding: 10px 20px;
+  margin-top: 90px;
+  background: white;
+  color: #333;
+  border: none;
+  cursor: pointer;
+  margin-left: 660px;
+}
+.image-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  position: absolute;
+  margin-top: 40px;
+}
+
+.image-grid img {
+  width: calc(33.33% - 20px); 
+  height: auto;
+  display: block;
+}
+        
+
+        h2{
+          font-family: "Pacifico", cursive;  
+          color: black;
+          margin-left: 690px;
+        }
+        p{
+            color: black;
+            margin-left: 500px;
+            position: absolute;
+            margin-top: 10px;
+        }
+
+.hamburger {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #1A1918;
+  margin-left: auto;
+  align-self: center;
+}
+        .nav-links {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  background-color: transparent;
+  padding: 0;
+}
+         * {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+
+body {
+ font-family: Arial, sans-serif;
+ color: #F5F5F5;
+}
+div{
+ background-color: #F5F5F5;
+ 
+}
+.subnav{
+ display: flex;
+ padding: 40px;
+ width: 100%;
+ justify-content: flex-end; 
+ 
+ 
+
+ 
+}
+div{
+    background-color: white;
+  }
+.subnav a {
+ text-decoration: none;
+ color: #1A1918;
+ margin: 15px; 
+ cursor: pointer;
+ font-size:small;
+}
+
+
+.branding{
+ display: flex;
+ align-items: center;
+ gap: 15px;
+ margin-right: 700px;
+ 
+}
+
+.logo{
+ width: 40px; 
+ height: 30px;
+ cursor: pointer;
+ 
+ 
+ 
+}
+.title{
+ font-size: 24px;
+ font-weight: 600;
+ color:black;
+ cursor: pointer;
+ 
+}
+@media screen and (max-width: 932px) {
+    .black{
+        position: absolute;
+        margin-top: 2600px;
+    }
+  .subnav {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    
+  }
+
+  .branding {
+    margin: 0;
+    flex: 1;
+    display: flex;
+    align-items: center;
+  }
+  body {
+  font-family: Arial, sans-serif;
+  color:white;
+}
+
+  .subnav-links {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    background-color: #f5f5f5;
+    padding: 20px;
+  }
+
+  .subnav-links a {
+    padding: 10px 0;
+    margin: 0;
+    font-size: 16px;
+    color: #1A1918;
+    
+  }
+  .nav-links {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    background-color: #f5f5f5;
+    padding: 20px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+  }
+  .main{
+    display: none;
+  }
+  
+  .image-grid img {
+    width: calc(50% - 20px); /* 2 per row */
+  }
+
+
+
+  .image-grid img {
+    width: 100%; /* 1 per row */
+  }
+h2{
+    margin-left: 155px;
+}
+p{
+    display: none;
+}
+.btn{
+    display: none;
+}
+.black{
+    display: none;
+}
+
+}
+     </style>
+     </head>
+
+<body>
+     <script>
+  function toggleMenu() {
+    const navLinks = document.querySelector('.nav-links');
+    navLinks.classList.toggle('active');
+  }
+</script>
+</body>
+</html>
